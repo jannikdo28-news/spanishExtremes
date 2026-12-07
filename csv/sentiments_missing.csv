@@ -156,10 +156,10 @@ fifth,fifth,ORDINAL,,,en,3.3999999999999995
 tens of thousands,tens of thousands,CARDINAL,,,en,3.3999999999999995
 a few hours,a few hours,TIME,,,en,3.3
 35,35,CARDINAL,,,en,3.3
-First,First,ORDINAL,,,en,3.3
-Argentines,Argentines,NORP,,,en,3.3
-May Long Weekend,May Long Weekend,DATE,,,en,3.3
 weeks,weeks,DATE,,,en,3.3
+Argentines,Argentines,NORP,,,en,3.3
+First,First,ORDINAL,,,en,3.3
+May Long Weekend,May Long Weekend,DATE,,,en,3.3
 five days,five days,DATE,,,en,3.2999999999999994
 48,48,CARDINAL,,,en,3.2
 sixth,sixth,ORDINAL,,,en,3.1999999999999993
@@ -240,24 +240,24 @@ at least 20,at least 20,CARDINAL,,,en,2.4
 7.7,7.7,CARDINAL,,,en,2.4
 Saharan,Saharan,NORP,,,en,2.4
 a weekend,a weekend,DATE,,,en,2.4
-"1,430","1,430",CARDINAL,,,en,2.4
+more than 40 degrees,more than 40 degrees,QUANTITY,,,en,2.4
+overnight,overnight,TIME,,,en,2.4
 the last century,the last century,DATE,,,en,2.4
 Andalusian,Andalusian,NORP,,,en,2.4
 up to 90 km/h,up to 90 km/h,QUANTITY,,,en,2.4
 recent decades,recent decades,DATE,,,en,2.4
-more than 40 degrees,more than 40 degrees,QUANTITY,,,en,2.4
-overnight,overnight,TIME,,,en,2.4
+World Championship,World Championship,EVENT,,,en,2.4
+"1,430","1,430",CARDINAL,,,en,2.4
 the last few hours,the last few hours,TIME,,,en,2.4
 Cubans,Cubans,NORP,,,en,2.4
 Android,Android,PRODUCT,,,en,2.4
 64,64,CARDINAL,,,en,2.4
-World Championship,World Championship,EVENT,,,en,2.4
 the Goya Awards,the Goya Awards,WORK_OF_ART,,,en,2.3000000000000003
 a few days,a few days,DATE,,,en,2.3
-Spaniard,Spaniard,NORP,,,en,2.3
 20 years,20 years,DATE,,,en,2.3
 this summer,this summer,DATE,,,en,2.3
 a month,a month,DATE,,,en,2.3
+Spaniard,Spaniard,NORP,,,en,2.3
 10 days,10 days,DATE,,,en,2.3
 40ºC,40ºC,CARDINAL,,,en,2.3
 2005,2005,DATE,,,en,2.3
@@ -278,8 +278,8 @@ morning,morning,TIME,,,en,2.2
 9,9,CARDINAL,,,en,2.2
 5%,5%,PERCENT,,,en,2.2
 Australian,Australian,NORP,,,en,2.2
-German,German,NORP,,,en,2.2
 Polish,Polish,NORP,,,en,2.2
+German,German,NORP,,,en,2.2
 More than 360,More than 360,CARDINAL,,,en,2.1999999999999997
 one hour,one hour,TIME,,,en,2.1999999999999997
 21,21,CARDINAL,,,en,2.1999999999999997
@@ -308,25 +308,25 @@ Seven,Seven,CARDINAL,,,en,2.0
 6 degrees,6 degrees,QUANTITY,,,en,2.0
 four days,four days,DATE,,,en,2.0
 June 21,June 21,DATE,,,en,2.0
-last night,last night,TIME,,,en,2.0
 112,112,CARDINAL,,,en,2.0
-the coming hours,the coming hours,TIME,,,en,2.0
-2020,2020,DATE,,,en,2.0
-42 degrees,42 degrees,QUANTITY,,,en,2.0
-1950,1950,DATE,,,en,2.0
-at least one,at least one,CARDINAL,,,en,2.0
-Dozens,Dozens,CARDINAL,,,en,2.0
+last night,last night,TIME,,,en,2.0
 February 28,February 28,DATE,,,en,2.0
+the coming hours,the coming hours,TIME,,,en,2.0
+Dozens,Dozens,CARDINAL,,,en,2.0
+at least one,at least one,CARDINAL,,,en,2.0
+2020,2020,DATE,,,en,2.0
+1950,1950,DATE,,,en,2.0
+42 degrees,42 degrees,QUANTITY,,,en,2.0
 the Centenario Stadium,the Centenario Stadium,FAC,,,en,1.9999999999999998
-Indian,Indian,NORP,,,en,1.9000000000000001
+the Copa Libertadores,the Copa Libertadores,FAC,,,en,1.9000000000000001
+Asturian,Asturian,NORP,,,en,1.9000000000000001
 4.1,4.1,CARDINAL,,,en,1.9000000000000001
 500,500,CARDINAL,,,en,1.9000000000000001
-the Copa Libertadores,the Copa Libertadores,FAC,,,en,1.9000000000000001
 the 1950s,the 1950s,DATE,,,en,1.9000000000000001
 Puerto Rican,Puerto Rican,NORP,0.25,1.2333333333333334,en,1.9000000000000001
 120,120,CARDINAL,,,en,1.9000000000000001
-Asturian,Asturian,NORP,,,en,1.9000000000000001
 This Sunday,This Sunday,DATE,,,en,1.9000000000000001
+Indian,Indian,NORP,,,en,1.9000000000000001
 the first day,the first day,DATE,,,en,1.9000000000000001
 the second half,the second half,DATE,,,en,1.9000000000000001
 Central American,Central American,NORP,,,en,1.9000000000000001
@@ -335,8 +335,8 @@ the night,the night,TIME,,,en,1.9000000000000001
 2030,2030,DATE,,,en,1.9000000000000001
 70%,70%,PERCENT,,,en,1.9000000000000001
 day,day,DATE,,,en,1.9000000000000001
-Moroccan,Moroccan,NORP,,,en,1.9000000000000001
 7,7,CARDINAL,,,en,1.9000000000000001
+Moroccan,Moroccan,NORP,,,en,1.9000000000000001
 4%,4%,PERCENT,,,en,1.9000000000000001
 three years,three years,DATE,,,en,1.9000000000000001
 24 hours,24 hours,TIME,,,en,1.9000000000000001
@@ -345,33 +345,33 @@ year,year,DATE,,,en,1.9000000000000001
 Conaprole,Conaprole,NORP,,,en,1.9000000000000001
 the 21st century,the 21st century,DATE,,,en,1.9000000000000001
 February 2026,February 2026,DATE,,,en,1.9000000000000001
-Boca,Boca,FAC,0.13157894736842105,0.24912280701754386,en,1.9000000000000001
-44ºC,44ºC,CARDINAL,,,en,1.9000000000000001
+1970,1970,DATE,,,en,1.9000000000000001
+May long weekend,May long weekend,DATE,,,en,1.9000000000000001
 four months,four months,DATE,,,en,1.9000000000000001
-29,29,CARDINAL,,,en,1.9000000000000001
-1877,1877,DATE,,,en,1.9000000000000001
 151,151,CARDINAL,,,en,1.9000000000000001
 Uruguayan Championship 2026,Uruguayan Championship 2026,EVENT,,,en,1.9000000000000001
 Last year,Last year,DATE,,,en,1.9000000000000001
-May long weekend,May long weekend,DATE,,,en,1.9000000000000001
-1970,1970,DATE,,,en,1.9000000000000001
-Aragonese,Aragonese,NORP,,,en,1.9000000000000001
-Dutch,Dutch,NORP,,,en,1.9000000000000001
 May 22,May 22,DATE,,,en,1.9000000000000001
-250,250,CARDINAL,,,en,1.9
+44ºC,44ºC,CARDINAL,,,en,1.9000000000000001
+Dutch,Dutch,NORP,,,en,1.9000000000000001
+Aragonese,Aragonese,NORP,,,en,1.9000000000000001
+Boca,Boca,FAC,0.13157894736842105,0.24912280701754386,en,1.9000000000000001
+29,29,CARDINAL,,,en,1.9000000000000001
+1877,1877,DATE,,,en,1.9000000000000001
 "this Tuesday, December 16","this Tuesday, December 16",DATE,,,en,1.9
-up to 20 liters,up to 20 liters,QUANTITY,,,en,1.9
 This last weekend,This last weekend,DATE,,,en,1.9
-April 15,April 15,DATE,,,en,1.8
+250,250,CARDINAL,,,en,1.9
+up to 20 liters,up to 20 liters,QUANTITY,,,en,1.9
 the month of February,the month of February,DATE,,,en,1.8
 the winter season,the winter season,DATE,,,en,1.8
-trans-Andean,trans-Andean,NORP,,,en,1.8
+Chavista,Chavista,NORP,,,en,1.8
+37,37,CARDINAL,,,en,1.8
 6.1,6.1,CARDINAL,,,en,1.8
 38 degrees,38 degrees,QUANTITY,,,en,1.8
-37,37,CARDINAL,,,en,1.8
+April 15,April 15,DATE,,,en,1.8
 19%,19%,PERCENT,,,en,1.8
 the second half of the year,the second half of the year,DATE,,,en,1.8
-Chavista,Chavista,NORP,,,en,1.8
+trans-Andean,trans-Andean,NORP,,,en,1.8
 2011,2011,DATE,,,en,1.8
 Half,Half,CARDINAL,,,en,1.8
 "More than 8,000","More than 8,000",CARDINAL,,,en,1.8
@@ -506,9 +506,9 @@ thousands of hectares,thousands of hectares,QUANTITY,,,en,1.6
 Monthly,Monthly,DATE,,,en,1.6
 the century,the century,DATE,,,en,1.6
 May 13,May 13,DATE,,,en,1.6
-2012,2012,DATE,,,en,1.6
 ninth,ninth,ORDINAL,,,en,1.6
 the month,the month,DATE,,,en,1.6
+2012,2012,DATE,,,en,1.6
 two years,two years,DATE,,,en,1.6
 the Civil War,the Civil War,EVENT,,,en,1.6
 four-year,four-year,DATE,,,en,1.6
@@ -529,9 +529,9 @@ a second season,a second season,DATE,,,en,1.3
 more than three years,more than three years,DATE,,,en,1.3
 1613,1613,CARDINAL,,,en,1.3
 1926,1926,DATE,,,en,1.3
+30°,30°,QUANTITY,,,en,1.3
 daytime,daytime,TIME,,,en,1.3
 "August 7, 1996","August 7, 1996",DATE,,,en,1.3
-30°,30°,QUANTITY,,,en,1.3
 the Antel Arena,the Antel Arena,FAC,,,en,1.3
 Swiss,Swiss,NORP,,,en,1.3
 season,season,DATE,,,en,1.3
@@ -698,9 +698,9 @@ square meter,square meter,QUANTITY,,,en,1.3
 "3,065","3,065",CARDINAL,,,en,1.3
 up to 85%,up to 85%,PERCENT,,,en,1.3
 Fujiwhara,Fujiwhara,NORP,,,en,1.3
-millions of years,millions of years,DATE,,,en,1.3
 up to nine meters,up to nine meters,QUANTITY,,,en,1.3
 the end of the month,the end of the month,DATE,,,en,1.3
+at least 12,at least 12,CARDINAL,,,en,1.3
 FreeClip,FreeClip,PRODUCT,,,en,1.3
 15 years,15 years,DATE,,,en,1.3
 A6,A6,CARDINAL,,,en,1.3
@@ -724,7 +724,7 @@ four hours,four hours,TIME,,,en,1.3
 50 years old,50 years old,DATE,,,en,1.3
 78,78,CARDINAL,,,en,1.3
 up to 80%,up to 80%,PERCENT,,,en,1.3
-at least 12,at least 12,CARDINAL,,,en,1.3
+millions of years,millions of years,DATE,,,en,1.3
 67,67,MONEY,,,en,1.3
 recent weeks,recent weeks,DATE,,,en,1.3
 Five,Five,CARDINAL,,,en,1.3
@@ -735,13 +735,12 @@ Weekend,Weekend,DATE,,,en,1.3
 the last minute,the last minute,TIME,,,en,1.3
 the last 40 years,the last 40 years,DATE,,,en,1.3
 "2,000","2,000",MONEY,,,en,1.3
-the end of the year,the end of the year,DATE,,,en,1.3
+86,86,DATE,,,en,1.3
 Almeria,Almeria,NORP,-0.033333333333333326,0.44999999999999996,en,1.3
+the end of the year,the end of the year,DATE,,,en,1.3
 700 meters,700 meters,QUANTITY,,,en,1.3
 Ten,Ten,CARDINAL,,,en,1.3
 2023,2023,DATE,,,en,1.3
-86,86,DATE,,,en,1.3
-the White House,the White House,FAC,,,en,1.2
 2:00 p.m.,2:00 p.m.,TIME,,,en,1.2
 29 days,29 days,DATE,,,en,1.2
 Tío Pepe Festival,Tío Pepe Festival,EVENT,,,en,1.2
@@ -749,21 +748,23 @@ Futttura,Futttura,NORP,,,en,1.2
 35 thousand,35 thousand,CARDINAL,,,en,1.2
 one million,one million,CARDINAL,,,en,1.2
 60,60,CARDINAL,,,en,1.2
+the White House,the White House,FAC,,,en,1.2
 Greens,Greens,NORP,,,en,1.2
 the World Cups,the World Cups,EVENT,,,en,1.2
 Family Hub,Family Hub,FAC,,,en,1.1
 39%,39%,PERCENT,,,en,1.0
-the Jacinto Canek Bilingual Intercultural Indigenous Normal School,the Jacinto Canek Bilingual Intercultural Indigenous Normal School,FAC,,,en,1.0
+the tenth consecutive year,the tenth consecutive year,DATE,,,en,1.0
 "today, Sunday, June 7","today, Sunday, June 7",DATE,,,en,1.0
+World Cups,World Cups,EVENT,,,en,1.0
 August 18,August 18,DATE,,,en,1.0
 The Sinking City 2,The Sinking City 2,WORK_OF_ART,,,en,1.0
 the Historic Center,the Historic Center,FAC,,,en,1.0
 Cristina,Cristina,WORK_OF_ART,-0.10526315789473684,0.02631578947368421,en,1.0
 just a week ago,just a week ago,DATE,,,en,1.0
 a couple of degrees,a couple of degrees,QUANTITY,,,en,1.0
-the tenth consecutive year,the tenth consecutive year,DATE,,,en,1.0
-the craziest night,the craziest night,TIME,,,en,1.0
+the Jacinto Canek Bilingual Intercultural Indigenous Normal School,the Jacinto Canek Bilingual Intercultural Indigenous Normal School,FAC,,,en,1.0
 "5,000 hectares","5,000 hectares",QUANTITY,,,en,1.0
+the craziest night,the craziest night,TIME,,,en,1.0
 albiceleste,albiceleste,NORP,,,en,1.0
 800 billion,800 billion,CARDINAL,,,en,1.0
 40 years,40 years,DATE,,,en,1.0
@@ -771,11 +772,11 @@ albiceleste,albiceleste,NORP,,,en,1.0
 thirteen,thirteen,CARDINAL,,,en,1.0
 the Azteca Stadium,the Azteca Stadium,FAC,,,en,1.0
 80 euros,80 euros,MONEY,,,en,1.0
-half a century,half a century,DATE,,,en,1.0
+"almost 800,000 million","almost 800,000 million",CARDINAL,,,en,1.0
 Sonic,Sonic,PRODUCT,,,en,1.0
 more than 600 km,more than 600 km,QUANTITY,,,en,1.0
 Polynesian,Polynesian,NORP,,,en,1.0
-1.0,1.0,CARDINAL,,,en,1.0
+half a century,half a century,DATE,,,en,1.0
 just 300 meters,just 300 meters,QUANTITY,,,en,1.0
 1:15 p.m.,1:15 p.m.,TIME,,,en,1.0
 "June 25, 2026","June 25, 2026",DATE,,,en,1.0
@@ -784,8 +785,8 @@ the first month of 2026,the first month of 2026,DATE,,,en,1.0
 'The Bear': Trailer,'The Bear': Trailer,WORK_OF_ART,,,en,1.0
 temperatures year after year,temperatures year after year,DATE,,,en,1.0
 the tenth year in a row,the tenth year in a row,DATE,,,en,1.0
-"almost 800,000 million","almost 800,000 million",CARDINAL,,,en,1.0
 January 12,January 12,DATE,,,en,1.0
+1.0,1.0,CARDINAL,,,en,1.0
 the 'Cup of Fear',the 'Cup of Fear',EVENT,,,en,1.0
 July last year,July last year,DATE,,,en,1.0
 USD $2.91,USD $2.91,MONEY,,,en,1.0
@@ -793,7 +794,6 @@ Spring,Spring,DATE,,,en,1.0
 39.59%,39.59%,PERCENT,,,en,1.0
 116,116,CARDINAL,,,en,1.0
 Turbo,Turbo,PRODUCT,,,en,1.0
-World Cups,World Cups,EVENT,,,en,1.0
 84%,84%,PERCENT,,,en,1.0
 Every week,Every week,DATE,,,en,1.0
 the beginning of this Saturday,the beginning of this Saturday,DATE,,,en,1.0
@@ -1696,10 +1696,10 @@ the 2027 World Cup,the 2027 World Cup,EVENT,,,en,1.0
 the northern half,the northern half,DATE,,,en,1.0
 "2,359","2,359",CARDINAL,,,en,1.0
 rescued years ago,rescued years ago,DATE,,,en,1.0
-At least three,At least three,CARDINAL,,,en,1.0
+at least two,at least two,CARDINAL,,,en,1.0
 "Friday, July 3","Friday, July 3",DATE,,,en,1.0
 "this Friday, July 3","this Friday, July 3",DATE,,,en,1.0
-at least two,at least two,CARDINAL,,,en,1.0
+At least three,At least three,CARDINAL,,,en,1.0
 "today, Thursday, July 2","today, Thursday, July 2",DATE,,,en,1.0
 last Wednesday the 24th,last Wednesday the 24th,DATE,,,en,1.0
 Tablato,Tablato,NORP,,,en,1.0
@@ -1879,7 +1879,7 @@ Welsh,Welsh,NORP,,,en,1.0
 the last afternoon,the last afternoon,TIME,,,en,1.0
 "9,000","9,000",CARDINAL,,,en,1.0
 3D,3D,CARDINAL,,,en,1.0
-"2,600 years","2,600 years",DATE,,,en,1.0
+1912,1912,DATE,,,en,1.0
 120 million,120 million,CARDINAL,,,en,1.0
 June to July,June to July,DATE,,,en,1.0
 three minutes,three minutes,TIME,,,en,1.0
@@ -1914,11 +1914,11 @@ a start to the week,a start to the week,DATE,,,en,1.0
 April 2025,April 2025,DATE,,,en,1.0
 the Six Nations,the Six Nations,FAC,,,en,1.0
 Vichy,Vichy,PRODUCT,,,en,1.0
-the year began,the year began,DATE,,,en,1.0
-up to 5 meters,up to 5 meters,QUANTITY,,,en,1.0
-26 centuries,26 centuries,DATE,,,en,1.0
-1912,1912,DATE,,,en,1.0
 "Last Thursday, March 5","Last Thursday, March 5",DATE,,,en,1.0
+up to 5 meters,up to 5 meters,QUANTITY,,,en,1.0
+"2,600 years","2,600 years",DATE,,,en,1.0
+the year began,the year began,DATE,,,en,1.0
+26 centuries,26 centuries,DATE,,,en,1.0
 International Women's Day,International Women's Day,EVENT,,,en,1.0
 95,95,CARDINAL,,,en,1.0
 Pro,Pro,PRODUCT,,,en,1.0
@@ -2424,7 +2424,7 @@ less than 6 euros,less than 6 euros,MONEY,,,en,1.0
 four years,four years,DATE,,,en,1.0
 48%,48%,PERCENT,,,en,1.0
 the beginning of summer than spring,the beginning of summer than spring,DATE,,,en,1.0
-Third winter,Third winter,DATE,,,en,1.0
+'36,'36,DATE,,,en,1.0
 "Wednesday, April 22","Wednesday, April 22",DATE,,,en,1.0
 millions for 48 hours,millions for 48 hours,TIME,,,en,1.0
 this April 21,this April 21,DATE,,,en,1.0
@@ -2439,7 +2439,11 @@ Balkan,Balkan,NORP,,,en,1.0
 Almost 40,Almost 40,CARDINAL,,,en,1.0
 One million,One million,CARDINAL,,,en,1.0
 April 21,April 21,DATE,,,en,1.0
-Cinco Villas,Cinco Villas,FAC,,,en,1.0
+"the Civil War
+
+ ","the Civil War
+
+ ",EVENT,,,en,1.0
 more than thirty,more than thirty,CARDINAL,,,en,1.0
 "At least 10,000","At least 10,000",CARDINAL,,,en,1.0
 Apertura 2026,Apertura 2026,EVENT,,,en,1.0
@@ -2454,12 +2458,8 @@ Cruzados,Cruzados,NORP,,,en,1.0
 the American Conference,the American Conference,EVENT,,,en,1.0
 46,46,DATE,,,en,1.0
 next month,next month,DATE,,,en,1.0
-'36,'36,DATE,,,en,1.0
-"the Civil War
-
- ","the Civil War
-
- ",EVENT,,,en,1.0
+Cinco Villas,Cinco Villas,FAC,,,en,1.0
+August 28,August 28,DATE,,,en,1.0
 a few days ago,a few days ago,DATE,,,en,1.0
 between the morning and the afternoon,between the morning and the afternoon,TIME,,,en,1.0
 3.5,3.5,CARDINAL,,,en,1.0
@@ -2477,7 +2477,7 @@ billion,billion,CARDINAL,,,en,1.0
 Sevillians,Sevillians,NORP,,,en,1.0
 the April Fair,the April Fair,EVENT,,,en,1.0
 more than seven decades,more than seven decades,DATE,,,en,1.0
-August 28,August 28,DATE,,,en,1.0
+Neapolitan,Neapolitan,NORP,,,en,1.0
 78 years ago,78 years ago,DATE,,,en,1.0
 "Almost 15,000","Almost 15,000",CARDINAL,,,en,1.0
 the Lyrid Meteor,the Lyrid Meteor,FAC,,,en,1.0
@@ -2491,7 +2491,7 @@ the Port of Barcelona,the Port of Barcelona,FAC,,,en,1.0
 Stranger Things:,Stranger Things:,WORK_OF_ART,,,en,1.0
 the hours,the hours,TIME,,,en,1.0
 30ºC,30ºC,CARDINAL,,,en,1.0
-Neapolitan,Neapolitan,NORP,,,en,1.0
+Third winter,Third winter,DATE,,,en,1.0
 warbonus,warbonus,PRODUCT,,,en,1.0
 May Long Weekend 2026,May Long Weekend 2026,DATE,,,en,1.0
 5.1 grams,5.1 grams,QUANTITY,,,en,1.0
@@ -2810,9 +2810,9 @@ the beginning of April,the beginning of April,DATE,,,en,1.0
 the 27th,the 27th,DATE,,,en,1.0
 the XXV Prize,the XXV Prize,WORK_OF_ART,,,en,1.0
 the Prado Museum,the Prado Museum,FAC,,,en,1.0
+The first month,The first month,DATE,,,en,1.0
 the Nonguén National Park,the Nonguén National Park,FAC,,,en,1.0
 52 days,52 days,DATE,,,en,1.0
-The first month,The first month,DATE,,,en,1.0
 one rainy night,one rainy night,TIME,,,en,1.0
 the 70s and 80s,the 70s and 80s,DATE,,,en,1.0
 Jew,Jew,NORP,,,en,1.0
@@ -2871,8 +2871,8 @@ USD $800 million,USD $800 million,MONEY,,,en,1.0
 up to USD $800 million,up to USD $800 million,MONEY,,,en,1.0
 a few km,a few km,QUANTITY,,,en,1.0
 the Champs-Élysées,the Champs-Élysées,FAC,,,en,1.0
-its first day,its first day,DATE,,,en,1.0
 thousands of years ago,thousands of years ago,DATE,,,en,1.0
+its first day,its first day,DATE,,,en,1.0
 Instagram,Instagram,WORK_OF_ART,,,en,1.0
 Many years later,Many years later,DATE,,,en,1.0
 65 years ago,65 years ago,DATE,,,en,1.0
